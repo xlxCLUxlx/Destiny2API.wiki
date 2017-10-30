@@ -28,8 +28,8 @@ sqlite_sequence | An internal table created by SQLite used to help implement   A
 
 Below you can see the Clan Banner Editor that Bungie has provided at their website and I will use this to show you what each item in the Clan Banner Editor equals in relation to the table names in the clanbanner_sql_content database.
 
-White = Bungie Clan Editor Name
-Red = clanbanner_sql_content table name
+**White** = Bungie Clan Editor Name
+**Red** = clanbanner_sql_content table name
 
 ![Clan Banner Editor](https://i.imgur.com/qvQhzEc.png)
 
